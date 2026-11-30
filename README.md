@@ -41,18 +41,21 @@ The application is built on .NET 10 with Blazor components and includes sample p
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `ColorPickerSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd create-blazor-color-picker-component-in-blazor-webassembly-app
 dotnet restore
-dotnet run
 ```
 
-Open the URL displayed in the terminal after the application starts.
+* Run the application:
+
+```bash
+dotnet run
+```
 
 ## References
 
